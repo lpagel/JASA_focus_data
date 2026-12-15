@@ -1,1 +1,3 @@
 -discarded_plots_speaker_variability/
+.*
+!.gitignore
